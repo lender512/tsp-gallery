@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TSP - Traveling Salesman Problem</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0a0a0a;
+            color: #f0f0f0;
+            line-height: 1.6;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 4rem 2rem;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        
+        h1 {
+            font-size: 3rem;
+            font-weight: 300;
+            letter-spacing: -0.02em;
+            margin-bottom: 1rem;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            color: #888;
+            font-weight: 300;
+        }
+        
+        .description {
+            max-width: 800px;
+            margin: 3rem auto;
+            font-size: 1.1rem;
+            line-height: 1.8;
+            color: #ccc;
+            text-align: justify;
+        }
+        
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        
+        .image-card {
+            background: #1a1a1a;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: transform 0.3s ease;
+        }
+        
+        .image-card:hover {
+            transform: translateY(-5px);
+        }
+        
+        .image-card img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 4rem;
+            padding-top: 2rem;
+            border-top: 1px solid #333;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>TSP</h1>
+            <p class="subtitle">Traveling Salesman Problem · Línea Continua</p>
+        </header>
+        
+        <div class="description">
+            <p>Esta obra traza una única línea ininterrumpida que conecta todos los puntos generados por el algoritmo de stippling, resolviendo una variante del clásico problema del viajante. Utilizando heurísticas de optimización (vecino más cercano y 2-opt), la línea serpentea por el espacio siguiendo un recorrido eficiente que revela la estructura subyacente de la distribución de puntos. El resultado es un dibujo de línea única que oscila entre la representación figurativa y el patrón laberíntico, donde la imagen emerge de la acumulación de trazos en las zonas de mayor densidad.</p>
+        </div>
+        
+        <div class="gallery" id="gallery">
+            <!-- Images will be added here -->
+        </div>
+        
+        <footer>
+            <p>Generative Art · 2025</p>
+        </footer>
+    </div>
+</body>
+</html>
